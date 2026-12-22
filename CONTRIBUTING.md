@@ -43,5 +43,5 @@ Before sharing screenshots or diagnostic reports, check the contents and filenam
 | --- | --- |
 | **Builds** | Build x64 and ARM64. Smoke-test each on matching Windows hardware where available. |
 | **ZIP contents** | Include `Walpa_x64.exe` and `Walpa_arm64.exe` next to one shared `w_langs/` folder containing `English.ini`. |
-| **Updater** | If the release includes a separate updater, verify it before packaging; external binaries are not covered by Walpa's build checks. |
+| **Updater** | Check `TSUpdater.exe` separately before packaging. It is built outside this repository and is not covered by Walpa's build checks. |
 | **Checksum** | Verify the final ZIP and record its SHA-256 in the release notes. Recheck the checksum whenever the uploaded ZIP is replaced. |

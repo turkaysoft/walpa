@@ -51,7 +51,7 @@ Available in **15 languages** with light, dark, and system themes. The Walpa app
 
 | Need | Where to go |
 | --- | --- |
-| **Project** | [Official website](https://turkaysoft.com) · [MIT license](LICENSE) |
+| **Project** | [Official website](https://turkaysoft.com/walpa) · [MIT license](LICENSE) |
 | **Help** | [Ask a question](https://github.com/turkaysoft/walpa/discussions/categories/q-a) · [Report a bug](https://github.com/turkaysoft/walpa/issues/new/choose) |
 | **Contribute** | [Contribution guide](CONTRIBUTING.md) · [Help translate](https://github.com/turkaysoft/walpa/discussions/1) |
 | **Privacy and security** | [Privacy policy](https://turkaysoft.com/privacy-policy) · [Security reporting](SECURITY.md) |
