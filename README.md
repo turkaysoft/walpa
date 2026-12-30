@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/81da914c-47e8-47f6-bc2a-33163344db9a" width="900" alt="Walpa's icon recoloring interface">
+  <img width="1010" height="633" alt="Walpa UI" src="https://github.com/user-attachments/assets/62e2b6cd-2889-4620-9888-1a08774a61d3" />
 </p>
 
 ## Explore Walpa
